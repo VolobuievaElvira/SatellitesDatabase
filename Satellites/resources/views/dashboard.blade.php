@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Satellite Dashboard</title>
+    <title>SatellitesDatabase: Dashboard</title>
 
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body>
-
+    <x-viewer-header />
     <main class="dashboard">
         <section class="dashboard-cards">
             <a href="{{ route('satellites') }}" class="dashboard-card satellite-bg" style="--card-image: url('{{ asset('images/satellite.png') }}')">
@@ -18,7 +18,7 @@
                     {{ $stats->satellites_count }}
                 </p>
 
-                <span>TBD</span>
+                <span>Every satellite<br> in the database</span>
             </a>
 
             <a  href="{{ route('countries') }}" class="dashboard-card satellite-bg" style="--card-image: url('{{ asset('images/earth.png') }}')">
@@ -28,7 +28,7 @@
                     {{ $stats->countries_count }}
                 </p>
 
-                <span>TBD</span>
+                <span>Every satellite<br> grouped by country</span>
             </a>
         </section>
 

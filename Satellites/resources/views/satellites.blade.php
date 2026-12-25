@@ -3,14 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Satellites | Satellite Hub</title>
+    <title>SatellitesDatabase: Satellites</title>
 
     @vite(['resources/css/app.css'])
 </head>
 <body>
-    
+    <x-viewer-header />
+
     <div class="satellites-page">
-        <h1>Satellites</h1>
+
+        <section class="page-info">
+            <h1>Satellites</h1>
+            <p>Click on any satellite to view details, or search by NORAD ID.</p>
+        </section>
 
         <form id="satellite-search">
             <input type="text" id="norad" placeholder="Enter NORAD ID..." required>
